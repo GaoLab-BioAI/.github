@@ -1,0 +1,28 @@
+# GaoLab-BioAI
+
+**Computational Pathology · Spatial Multi-omics · Tumor Microenvironment AI**  
+**计算病理 · 空间多组学 · 肿瘤微环境人工智能**
+
+Led by **Dr. Jian Gao (高健)**, Associate Investigator at the *Center for Immune Ageing and Rejuvenation, The First Affiliated Hospital of Chongqing Medical University* (重庆医科大学附属第一医院 免疫衰老与再生中心).
+
+🌐 **Lab Homepage & Full Publications**: [https://gaolab-bioai.github.io](https://gaolab-bioai.github.io)
+
+---
+
+### Core Research Focus | 研究方向
+1. **Spatial Tumor Ecology & Computational Pathology AI** — `ColonyMAP` (*Cancer Cell*, 2025) & `CellNura` (*Machine Learning with Applications*, 2026, Senior Corresponding).
+2. **Metabolite-Cell Communication & Systems Pharmacology** — `MACC` (*Nucleic Acids Research*, 2024, 14,000+ global uses), `MetNC` (*Frontiers in Chemistry*, 2022), `HIT 2.0` (*NAR*, 2022).
+3. **Clinical Multi-omics Stratification & Early Immune Evolution** — Chinese ESCC Subtypes (*STTT*, 2025), Longitudinal Multi-lesion LUAD (*Nat Commun*, 2024), Mast Cell / CTL & MAIT Immune Circuits (*Cancer Res*, 2023; *Nat Commun*, 2025).
+
+---
+
+### Selected Open Tools | 核心工具与资源
+- **CellNura** — Nucleus representation-aware deep learning for histopathology cell classification ([Code](https://github.com/daichong98/CellNura) · *Machine Learning with Applications*, 2026)
+- **ColonyMAP** — Spatial multi-omics community & immune niche (`MT²`) identification ([Paper](https://doi.org/10.1016/j.ccell.2025.01.012) · *Cancer Cell*, 2025)
+- **MACC** — Curated knowledgebase of metabolite-associated cell communications ([Web](http://macc.badd-cao.net) · *Nucleic Acids Research*, 2024)
+
+---
+
+### Join Us | 诚聘英才
+We are actively recruiting **Postdoctoral Fellows, Research Assistants, and Visiting Graduate Students** interested in Computational Pathology, Spatial Multi-omics, and AI for Biomedicine.  
+📩 Contact: `gaojian8977@gmail.com` (Please attach your CV and GitHub profile / representative code).
