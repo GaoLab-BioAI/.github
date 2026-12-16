@@ -17,7 +17,7 @@ Led by **Dr. Jian Gao (高健)**, Associate Investigator at the *Center for Immu
 ---
 
 ### Selected Open Tools | 核心工具与资源
-- **CellNura** — Nucleus representation-aware deep learning for histopathology cell classification ([Code](https://github.com/daichong98/CellNura) · *Machine Learning with Applications*, 2026)
+- **CellNura** — Nucleus representation-aware deep learning for histopathology cell classification ([Code](https://github.com/GaoLab-BioAI/CellNura) · *Machine Learning with Applications*, 2026)
 - **ColonyMAP** — Spatial multi-omics community & immune niche (`MT²`) identification ([Paper](https://doi.org/10.1016/j.ccell.2025.01.012) · *Cancer Cell*, 2025)
 - **MACC** — Curated knowledgebase of metabolite-associated cell communications ([Web](http://macc.badd-cao.net) · *Nucleic Acids Research*, 2024)
 
