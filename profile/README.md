@@ -6,7 +6,9 @@
 Led by **Dr. Jian Gao (高健)**, Associate Investigator at the *Center for Immune Ageing and Rejuvenation, The First Affiliated Hospital of Chongqing Medical University* (重庆医科大学附属第一医院 免疫衰老与再生中心), and Young Editorial Board Member of *Phenomics*.
 
 🌐 **Lab Homepage & Full Publications**: [https://gaolab-bioai.github.io](https://gaolab-bioai.github.io)  
-🆔 **ORCID**: [0000-0002-0446-7471](https://orcid.org/0000-0002-0446-7471)
+🆔 **ORCID**: [0000-0002-0446-7471](https://orcid.org/0000-0002-0446-7471)  
+🎓 **Google Scholar**: [Jian Gao (高健)](https://scholar.google.com/citations?user=KFjg3jIAAAAJ&hl=en)  
+📩 **Email**: `jian_gao@hospital.cqmu.edu.cn` / `gaojian8977@gmail.com`
 
 ---
 
@@ -19,11 +21,11 @@ Led by **Dr. Jian Gao (高健)**, Associate Investigator at the *Center for Immu
 
 ### Selected Open Tools | 核心工具与资源
 - **CellNura** — Nucleus representation-aware deep learning for histopathology cell classification ([Code](https://github.com/GaoLab-BioAI/CellNura) · *Machine Learning with Applications*, 2026)
-- **ColonyMAP** — Spatial multi-omics community & immune niche (`MT²`) identification ([Code](https://github.com/wangjun-hub/CODEX_SCLC) · [Paper](https://doi.org/10.1016/j.ccell.2025.01.012) · *Cancer Cell*, 2025)
+- **ColonyMAP** — Spatial multi-omics community & immune niche (`MT²`) identification ([Code](https://github.com/GaoLab-BioAI/ColonyMAP-SCLC) · [Paper](https://doi.org/10.1016/j.ccell.2025.01.012) · *Cancer Cell*, 2025)
 - **MACC** — Curated knowledgebase of metabolite-associated cell communications ([Web](http://macc.badd-cao.net) · *Nucleic Acids Research*, 2024)
 
 ---
 
 ### Join Us | 诚聘英才
 We are actively recruiting **Postdoctoral Fellows, Research Assistants, and Visiting Graduate Students** interested in Computational Pathology, Spatial Multi-omics, and AI for Biomedicine.  
-📩 Contact: `gaojian8977@gmail.com` (Please attach your CV and GitHub profile / representative code).
+📩 Contact: `jian_gao@hospital.cqmu.edu.cn` / `gaojian8977@gmail.com` (Please attach your CV and GitHub profile / representative code).
