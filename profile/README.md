@@ -3,9 +3,9 @@
 **Computational Pathology · Spatial Multi-omics · Tumor Microenvironment AI**  
 **计算病理 · 空间多组学 · 肿瘤微环境人工智能**
 
-Led by **Dr. Jian Gao (高健)**, Associate Investigator at the *Center for Immune Ageing and Rejuvenation, The First Affiliated Hospital of Chongqing Medical University* (重庆医科大学附属第一医院 免疫衰老与再生中心), and Young Editorial Board Member of *Phenomics*.
+**Dr. Jian Gao (高健)**, Associate Investigator at the *Center for Immune Ageing and Rejuvenation, The First Affiliated Hospital of Chongqing Medical University* (重庆医科大学附属第一医院 免疫衰老与再生中心), and Young Editorial Board Member of *Phenomics*.
 
-🌐 **Lab Homepage & Full Publications**: [https://gaolab-bioai.github.io](https://gaolab-bioai.github.io)  
+🌐 **Personal Homepage & Full Publications | 个人主页**: [https://gaolab-bioai.github.io](https://gaolab-bioai.github.io)  
 🆔 **ORCID**: [0000-0002-0446-7471](https://orcid.org/0000-0002-0446-7471)  
 🎓 **Google Scholar**: [Jian Gao (高健)](https://scholar.google.com/citations?user=KFjg3jIAAAAJ&hl=en)  
 📩 **Email**: `jian_gao@hospital.cqmu.edu.cn` / `gaojian8977@gmail.com`
